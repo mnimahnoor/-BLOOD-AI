@@ -446,24 +446,18 @@ def build_app():
             btn.click(make_nav(i), None, pages + nav_buttons)
 
         demo.load(None, None, None, js="() => { document.body.classList.add('dark'); }")
-    return demo
+    return demo 
 
 
 if __name__ == "__main__":
     print("Starting BLOOD-AI ...")
+
     for s in ml.get_status():
         print(f"  [{'OK' if s.available else 'MISSING'}] {s.label}: {s.detail}")
-    app = build_app()
-    app.queue().launch(inbrowser=True, allowed_paths=[str(config.OUTPUT_DIR), str(config.ASSETS_DIR)])
-
-
-if __name__ == "__main__":
-    for s in model_loader.get_status():
-        print(f"  [{'OK' if s.available else 'MISSING'}] {s.label}: {s.detail}")
 
     app = build_app()
 
-    port = int(os.environ.get("PORT", 7860))
+    port = int(os.environ.get("PORT", 7861))
 
     app.queue().launch(
         server_name="0.0.0.0",
