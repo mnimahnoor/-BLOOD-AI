@@ -1,0 +1,15 @@
+BLOOD-AI - 3 STEPS ONLY
+
+1) Install Python 3.11 from python.org (tick "Add python.exe to PATH"). Skip if already installed.
+
+2) Copy your model files:
+     models\stage1\   <- YOLOv8n-cls .pt file  AND  MobileNetV2 .pth file
+     models\stage2\   <- YOLOv8 detection best.pt
+     models\stage3\   <- BLOOD_AI_Stage3_Best_UNet.pth
+   (File names do not matter, only the folder.)
+
+3) Double-click  RUN_BLOOD_AI.bat
+   First time it installs everything by itself (5-15 min), then opens the app in your browser.
+   Next time it starts in a few seconds.
+
+If any error appears: take a screenshot of the window and send it.

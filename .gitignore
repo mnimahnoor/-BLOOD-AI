@@ -1,0 +1,19 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.DS_Store
+app.py.bak
+
+models/stage1/last (1).pt
+
+models/stage1/last (1).pt
+
+models/stage1/last (1).pt
+
+core/best (3).pt
+*.bak
